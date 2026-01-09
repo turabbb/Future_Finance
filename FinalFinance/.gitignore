@@ -1,0 +1,209 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Node.js / React Frontend
+node_modules/
+/.pnp
+.pnp.js
+
+# Production builds
+/dist
+/build
+frontend2/dist/
+frontend2/build/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# ESLint cache
+.eslintcache
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Yarn Integrity file
+.yarn-integrity
+
+# parcel-bundler cache
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+
+# Vite build output
+dist-ssr
+*.local
+
+# Serverless directories
+.serverless/
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+
+# TernJS port file
+.tern-port
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+
+# Machine Learning Models
+*.h5
+*.pkl
+*.joblib
+checkpoints/
+
+# AI/ML specific
+*.npy
+*.npz
+*.hdf5
+data/
+datasets/
+
+# Backup files
+*.bak
+*.backup
+*.tmp
+*.temp
+
+# Temporary files
+temp/
+tmp/
+
+# Media files (if any)
+media/
+uploads/
+static/media/
+
+# Local configuration files
+config.local.py
+local_settings.py
+settings_local.py
+
+# API Keys and sensitive data (double protection)
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+
+# Package lock files (choose one based on your preference)
+# Uncomment the one you don't want to track
+# package-lock.json
+# yarn.lock
+
+# Testing
+.coverage
+htmlcov/
+.tox/
+.cache
+.pytest_cache/
+
+# Documentation build
+docs/_build/
+site/
+
+# Local development
+.devcontainer/
+docker-compose.override.yml
